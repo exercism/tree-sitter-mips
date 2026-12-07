@@ -206,7 +206,7 @@ module.exports = grammar({
       field('mnemonic', choice($.instruction_mnemonic, $.macro_variable)),
       optional(choice(
         seq(
-          choice($._whitespace, $._block_comment),
+          choice($._whitespace, $._block_comment, ','),
           optional(field('operands', $.operands)),
         ),
       )),

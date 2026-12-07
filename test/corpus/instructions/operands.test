@@ -110,3 +110,17 @@ baz
       (string)))
   (instruction
     mnemonic: (instruction_mnemonic)))
+
+==========
+[instructions/operands] comma after the mnemonic
+==========
+addi, $t0, $t0, 1
+---
+
+(program
+  (instruction
+    mnemonic: (instruction_mnemonic)
+    operands: (operands
+      (register)
+      (register)
+      (decimal))))
